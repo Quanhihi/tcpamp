@@ -13,7 +13,7 @@
 #include <sys/select.h>
 
 typedef struct {
-    char host[64];
+    char host[128];
     uint16_t port;
 } target_t;
 
