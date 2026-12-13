@@ -46,7 +46,7 @@ sudo ./synack <Target_IP> <Target_Port> <Reflector_File> <Threads> <Duration_in_
 
 **Example:** Target IP `1.2.3.4` on port `80`, using `list.txt` as reflectors, 50 threads, running for 300 seconds:
 ```bash
-sudo ./synack 1.2.3.4 14445 list.txt 50 300
+sudo ./synack 1.2.3.4 80 list.txt 50 300
 ```
 
    
